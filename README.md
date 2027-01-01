@@ -50,7 +50,7 @@ From early workflow exploration and deep-learning studies in 2024, through AI-as
 | [GitHub](https://github.com/lostlight530) | lostlight530 | Open-source engineering, research software and technical discussions |
 | [Hugging Face](https://huggingface.co/lostlight520) | lostlight520 | Model experiments and evaluation |
 | [AtomGit / GitCode](https://gitcode.com/lolight) | @lolight · lostlight-loveCxx | openJiuwen, CANN, ModelEngine, AtomCode: open-source engineering and feedback |
-| [Gitee](https://gitee.com/Earthquake438) | @Earthquake438 · lost light | Open-source practice |
+| [Gitee](https://gitee.com/Earthquake438) | @Earthquake438 · lost light | OpenCloudOS contributions and security policy prototypes |
 | [OpenI](https://openi.pcl.ac.cn/lostlight) | lostlight | AI models and Chinese computing infrastructure |
 | [MindSpore Forum](https://discuss.mindspore.cn/) | Lostllight | Technical articles and discussions |
 | [Google Developer Forums](https://discuss.google.dev/) | light_lost | ADK, A2A and agent execution boundaries |
@@ -59,7 +59,7 @@ From early workflow exploration and deep-learning studies in 2024, through AI-as
 | [Baidu Miaoda Community](https://www.miaoda.cn/community/questions) | lostlight520 | Application development and product feedback |
 | [Discord](https://discord.com/) | caibushibuhuidacargoni_40671 | Developer and research community exchanges |
 
-Independent open-science collaboration: [Cohere Labs Open Science Community](https://cohere.com/research/open-science) member · ML Agents · SemEval shared-task collaboration within the ACL ecosystem
+Independent open-science collaboration: [Cohere Labs Open Science Community](https://cohere.com/research/open-science) member · Open research collaboration
 
 ### Creative experiments
 
