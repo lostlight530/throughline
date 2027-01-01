@@ -2,6 +2,8 @@
 
 **English** · [简体中文](README.zh.md)
 
+[Visit the public website](https://lostlight530.github.io/throughline/)
+
 An evolving record of principles, research, engineering, and human–AI collaboration.
 
 ## Purpose
