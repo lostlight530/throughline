@@ -68,3 +68,7 @@ Concrete mechanisms are useful comparators when their scope is not overstated. D
 这些问题保持开放，不预设研究结论，不要求每个时间周期产生新论证
 
 Future comparative notes may link directly to original research or publicly documented industry practice. New observations may challenge the principles, but the criteria for revision remain in [MAINTENANCE.md](MAINTENANCE.md).
+
+## 5. Independent inquiries / 独立专题
+
+- 2027-01-01 — [From Task Completion to Verifiable Understanding](specials/2027-01-01-verifiable-multi-agent-collaboration.md) · [从任务完成到可核验的认识](specials/2027-01-01-verifiable-multi-agent-collaboration.zh.md) — Division of work, evidence and human responsibility in complex multi-agent systems
