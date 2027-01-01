@@ -1,0 +1,22 @@
+{
+  "cff-version": "1.2.0",
+  "message": "To cite this documentary work, use the preferred generic citation and identify the specific revision when appropriate.",
+  "title": "Throughline",
+  "authors": [
+    {
+      "family-names": "lostlight"
+    }
+  ],
+  "url": "https://github.com/lostlight530/throughline",
+  "license": "CC-BY-4.0",
+  "preferred-citation": {
+    "type": "generic",
+    "title": "Throughline",
+    "authors": [
+      {
+        "family-names": "lostlight"
+      }
+    ],
+    "url": "https://github.com/lostlight530/throughline"
+  }
+}
