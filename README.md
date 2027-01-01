@@ -29,6 +29,16 @@ The preceding fourteen research and engineering repositories retain their indepe
 
 [Research origins and external comparisons](RESEARCH.md) · [Open research](OPEN_RESEARCH.md)
 
+### Sentinel Series · 2026
+
+Independent interdisciplinary research on natural systems, spatiotemporal data and evidence verification, alongside the fourteen research and engineering repositories.
+
+- **Global Tropical Cyclone Verification Sentinel** — Forecasts and verification across eight ocean basins; the October–November 2026 historical archive spans 48 dates and contains 546 files
+- **Global Sand and Dust Storm Intelligence Sentinel** — Retrospective research on high-impact global sand and dust events in 2025 and cross-regional transport
+- **Global Debris Flow Intelligence Sentinel** — Retrospective research on 2025 global debris-flow events, event identity, movement classification and multi-source evidence
+
+Three independent research lines, each with its own disciplinary focus and research archive.
+
 ## Journey
 
 **2024 → 2025 → 2026 → 2027**
