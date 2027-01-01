@@ -2,6 +2,8 @@
 
 [English](README.md) · **简体中文**
 
+[访问独立网站](https://lostlight530.github.io/throughline/zh/)
+
 跨越不同阶段，贯穿理念、科研、工程与人机协作的独立记录
 
 ## 定位
