@@ -49,14 +49,14 @@ Throughline 记录并检验在计算机科学、开放科研、工程与人机�
 | --- | --- | --- |
 | [GitHub](https://github.com/lostlight530) | lostlight530 | 开源工程、科研软件与技术交流 |
 | [Hugging Face](https://huggingface.co/lostlight520) | lostlight520 | 模型实测与评估 |
-| [AtomGit / GitCode](https://gitcode.com/lolight) | @lolight · lostlight-loveCxx | openJiuwen、CANN、ModelEngine、AtomCode 开源工程与反馈 |
+| [AtomGit / GitCode](https://gitcode.com/lolight) | @lolight · lostlight-loveCxx | openJiuwen、CANN、AtomCode 开源工程与反馈 |
 | [Gitee](https://gitee.com/Earthquake438) | @Earthquake438 · lost light | OpenCloudOS 开源贡献与安全策略原型 |
 | [OpenI](https://openi.pcl.ac.cn/lostlight) | lostlight | AI 模型与国产算力实践 |
-| [MindSpore Forum](https://discuss.mindspore.cn/) | Lostllight | 技术文章与交流 |
+| [MindSpore Forum](https://discuss.mindspore.cn/) | Lostllight | MindSpore 框架实践、AI 算法与论文技术解读 |
 | [Google Developer Forums](https://discuss.google.dev/) | light_lost | ADK、A2A 与 Agent 执行边界 |
 | [Google Developer Program](https://g.dev/lostlight-love-CXX) | lostlight520 | 开发者学习与探索 |
 | [OpenAI Developer Community](https://community.openai.com/) | light-lost | Agent SDK 与技术交流 |
-| [百度秒哒社区](https://www.miaoda.cn/community/questions) | lostlight520 | 应用开发与产品反馈 |
+| [百度秒哒社区](https://www.miaoda.cn/community/questions) | lostlight520 | AI Coding、零／低代码应用开发与产品反馈 |
 | [Discord](https://discord.com/) | caibushibuhuidacargoni_40671 | 开发者交流与开放科研 |
 
 独立国际科研协作：[Cohere Labs Open Science Community](https://cohere.com/research/open-science) 成员 · 开放科研协作
