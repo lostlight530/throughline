@@ -72,3 +72,5 @@ Future comparative notes may link directly to original research or publicly docu
 ## 5. Independent inquiries / 独立专题
 
 - 2027-01-01 — [Preserving the Traceability of Understanding in Complex Collaboration](specials/2027-01-01-verifiable-multi-agent-collaboration.md) · [在复杂协作中保留认识的可追索性](specials/2027-01-01-verifiable-multi-agent-collaboration.zh.md) — Task topology, recovery, relational synthesis, evidence provenance and human judgment in complex multi-agent collaboration
+
+- 2027-01-02 — [A document’s role is not its format](specials/2027-01-02-document-role-and-stewardship.md) · [文档的角色不同于文件格式](specials/2027-01-02-document-role-and-stewardship.zh.md) — Metadata type, activity role, navigation and historical preservation in public maintenance practice
